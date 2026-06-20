@@ -1,0 +1,38 @@
+Steps
+
+Open cmd and run
+cd C:\Users\Ansh\OneDrive\Documents\Projects\interview-ai-yt\Backend
+node server.js
+
+
+If terminal shows: 
+Server is running on port 3000
+Connected to Database
+
+It’s good
+
+
+Now open a new terminal 
+cd C:\Users\Ansh\OneDrive\Documents\Projects\interview-ai-yt\Frontend
+npm run dev
+
+If it shows: 
+http://localhost:5173
+
+It’s good
+
+Open browser and open the link
+Login with any email 
+(saved mein hai ek to usse hi kar lio)
+user: Abc123
+email: abc123@gmail.com
+pass: abc1230001
+
+In target job:
+Frontend Developer role requiring React, JavaScript, HTML, CSS, Git, and problem solving skills. Candidate should have knowledge of modern frontend frameworks and ability to build responsive web applications.
+
+
+Resume is in document folder with name
+Frontend Resume
+Try 1-2 times until it shows loading 
+Then bas wait for results
